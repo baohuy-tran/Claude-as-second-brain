@@ -4,7 +4,7 @@ created: {{date}}
 tags: []
 status: active
 date: {{date}}
-with: []
+with: 
 project: "[[]]"
 ---
 

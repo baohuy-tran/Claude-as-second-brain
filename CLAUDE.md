@@ -18,13 +18,13 @@ This folder is an Obsidian vault organised with PARA. Follow these rules for eve
 
 Ask these questions in this order and stop at the first "yes":
 
-1. Has a finish line? → `10 Projects`
-2. Something suffers if ignored? → `20 Areas`
-3. Interesting/useful someday? → `30 Resources`
-4. No longer active? → `40 Archive`
+1. No longer active? → `40 Archive`
+2. Has a finish line? → `10 Projects`
+3. Something suffers if ignored? → `20 Areas`
+4. Interesting/useful someday? → `30 Resources`
 5. Unsure → leave in `00 Inbox`
 
-- Each uni unit is a project folder, e.g. `10 Projects/SIT315 – T3 2026/`.
+- Each uni unit is a project folder, e.g. `10 Projects/SIT315 - T3 2026/`.
   Move it to `40 Archive` when the trimester ends.
 - Documents (PDFs, images) go in `Attachments/` and are embedded with `![[file]]`.
 
@@ -37,9 +37,10 @@ Every note starts with YAML frontmatter. It must be the first thing in the file,
 | `type`    | One of: `lecture`, `meeting`, `concept`, `project`, `idea`, `reference` |
 | `created` | `YYYY-MM-DD`                                                         |
 | `tags`    | Only from: `uni`, `open-source`, `career`, `personal`                 |
-| `status`  | `active` or `done` (for projects, meetings, tasks)                   |
+| `status`  | `active` or `done` (projects and meetings only)                      |
 | `date`    | Meetings only: when it happened, `YYYY-MM-DD`                        |
 | `with`    | Meetings only: who attended                                          |
+| `project` | Optional: quoted link to the project note, for any note that serves a project |
 
 - **Never invent new tags.** If none of the four fit, ask me.
 - Wikilinks inside frontmatter must be quoted: `project: "[[Name]]"`.
@@ -52,8 +53,8 @@ Example (meeting):
     tags: [uni]
     status: done
     date: 2026-11-30
-    with: ["[[Jane Doe]]"]
-    project: "[[SIT315 – T3 2026]]"
+    with: Jane Doe
+    project: "[[SIT315 - T3 2026]]"
     ---
 
 ## Linking
